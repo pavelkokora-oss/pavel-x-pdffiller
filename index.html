@@ -266,7 +266,7 @@
     </header>
     <div class="hero-grid">
       <div>
-        <div style="margin-top:36px"><span class="pill">Re: Principal Product Manager, pdfFiller</span><span class="pill">I&#x27;m based in Barcelona</span></div>
+        <div style="margin-top:36px"><a class="pill" href="https://jobs.lever.co/airslate/e62cfb1f-4bf1-4ba7-89b3-7764e2bb1a5c" target="_blank" rel="noopener" style="text-decoration:none">Re: Principal Product Manager, pdfFiller ↗</a><span class="pill">I&#x27;m based in Barcelona</span></div>
         <h1>Hi, I&#x27;m Pavel.<br>I think we fit.</h1>
         <p class="hero-sub">Trial to paid, renewals, paid traffic that pays back: I&#x27;ve done each with real money. 6+ years in product.</p>
         <div class="actions">
@@ -397,13 +397,23 @@
   .path-kpis { display:flex; gap:40px; flex-wrap:wrap; }
   .path-kpis b { display:block; font-family:var(--font-head); font-weight:var(--head-weight); font-size:clamp(28px,3vw,38px); color:var(--accent); line-height:1; }
   .path-kpis span { display:block; margin-top:6px; font-size:14px; color:var(--muted); }
+  /* CV box in the company's own upload-box style: solid rounded frame, dashed inner frame */
+  .cvbox { display:block; margin-top:28px; padding:10px; border:1px solid #cfcfcf; border-radius:12px; background:#fff;
+           text-decoration:none; color:var(--ink); }
+  .cvbox-in { display:block; border:1px dashed #a9a9a9; padding:26px 20px 20px; text-align:center; }
+  .cvbox svg { display:block; width:40px; height:52px; margin:0 auto 12px; }
+  .cvbox-t { display:block; font-family:'Open Sans', Arial, sans-serif; font-weight:600; font-size:clamp(18px,2vw,22px); color:#2c2c2c; }
+  .cvbox-b { display:inline-block; margin-top:16px; padding:11px 34px; border-radius:6px; background:var(--accent); color:#fff;
+             font-family:'Open Sans', Arial, sans-serif; font-weight:700; font-size:16px; }
+  .cvbox:hover .cvbox-b { filter:brightness(.95); }
+  .cvbox-n { display:block; margin-top:14px; font-size:13px; color:#6b6b6b; }
 </style>
 <section class="band path" id="path">
   <div class="wrap">
     <h2>My path</h2><div class="path-recent"><h3>Most recently: Head of LatAm at <a href="https://algonova.com/" target="_blank" rel="noopener">Algonova ↗</a></h3><div class="path-kpis"><div><b>~$2M</b><span>yearly P&amp;L I owned</span></div><div><b>200+</b><span>people in the unit</span></div></div></div>
     <div class="path-list"><div class="path-row"><span class="path-years">2017–2019</span><span>Digital marketing: SEO, SMM, ads</span></div><div class="path-row"><span class="path-years">2020–2021</span><span><a href="https://www.facebook.com/Ennergiia/" target="_blank" rel="noopener">Ennergiia ↗</a> (fashion e-com, a subsidiary of <a href="https://sdvor.com/" target="_blank" rel="noopener">Stroitelny Dvor ↗</a>): digital marketing manager → product manager</span></div><div class="path-row"><span class="path-years">2021</span><span>Founder of a digital agency</span></div><div class="path-row"><span class="path-years">2021–2023</span><span><a href="https://praktika.ai/" target="_blank" rel="noopener">Praktika.ai ↗</a>: first employee, PM</span></div><div class="path-row"><span class="path-years">2023–2024</span><span><a href="https://eqvanta.com/" target="_blank" rel="noopener">Eqvanta ↗</a>: Head of Product</span></div><div class="path-row"><span class="path-years">2024–2025</span><span><a href="https://galeai-app.github.io/" target="_blank" rel="noopener">GaleAI ↗</a>: co-founder &amp; CEO</span></div><div class="path-row"><span class="path-years">2025–2026</span><span><a href="https://algonova.com/" target="_blank" rel="noopener">Algonova ↗</a>: product leader → Head of LatAm</span></div></div>
-    <div class="path-foot"><span class="small">The full story, with numbers for every role.</span>
-      <a class="btn" href="Pavel_Kokora_CV.pdf" target="_blank" rel="noopener">↓ Download my CV (PDF)</a></div>
+    <a class="cvbox" href="Pavel_Kokora_CV.pdf" target="_blank" rel="noopener"><span class="cvbox-in"><svg viewBox="0 0 40 52" fill="none" aria-hidden="true"><path d="M2 2h24l12 12v36H2z" stroke="#333" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 2v12h12" stroke="#333" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 16h14M8 21h20M8 26h16M8 31h12M8 36h10" stroke="#7a7a7a" stroke-width="2.2" stroke-linecap="round"/><path d="M31 47V35m-5 5 5-5 5 5" stroke="#2f80ed" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="cvbox-t">Click here to upload my CV</span><span class="cvbox-b">My CV</span><span class="cvbox-n">PDF, 164 KB. The full story, with numbers for every role.</span></span></a>
   </div>
 </section>
 
